@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Contacto y consultas sobre moda | GLOSSSY GRL</title>
+  <meta name="description" content="Contacta con GLOSSSY GRL para enviar consultas, sugerencias o propuestas de colaboración. Encuentra también los datos de contacto de las marcas del catálogo.">
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.2/font/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="CSS/estilos.css">
+</head>
+<body class="pagina-interna">
+  <header class="cabecera-inicio">
+    <a class="marca-sitio" href="index.html" aria-label="GLOSSSY GRL, inicio">
+      <img src="imagenes/glossylogo.png" alt="GLOSSSY GRL">
+    </a>
+    <nav aria-label="Navegación principal">
+      <a href="index.html">Inicio</a>
+      <a href="marcas.html">Marcas</a>
+      <a href="estilos.html">Estilos</a>
+      <a href="ofertas.html">Ofertas</a>
+      <a href="contactos.html" aria-current="page">Contacto</a>
+    </nav>
+  </header>
+  <div class="titulo-pagina"><p class="ceja-portada">GLOSSSY GRL</p><h1>Contacto</h1></div>
+
+  <main class="lista-contactos">
+    <section class="contacto-marca">
+      <div class="logo-marca">
+        <img src="imagenes/wego_image.png" alt="wego" width="100">
+      </div>
+      <div>
+        <h2>WEGO</h2>
+        <p>Correo: info@wego.jp</p>
+      </div>
+    </section>
+
+    <section class="contacto-marca">
+      <div class="logo-marca">
+        <img src="imagenes/beams_image.gif" alt="beams" width="100">
+      </div>
+      <div>
+        <h2>BEAMS</h2>
+        <p>Correo: info@beams.jp</p>
+      </div>
+    </section>
+
+    <section class="contacto-marca">
+      <div class="logo-marca">
+        <img src="imagenes/ur_image.png" alt="urban" width="100">
+      </div>
+      <div>
+        <h2>URBAN REVIVO</h2>
+        <p>Correo: service@urbanrevivo.com</p>
+      </div>
+    </section>
+
+    <section class="contacto-marca">
+      <div class="logo-marca">
+        <img src="imagenes/nangin9_image.png" alt="naning" width="100">
+      </div>
+      <div>
+        <h2>NANING9</h2>
+        <p>Correo: help@naning9.com</p>
+      </div>
+    </section>
+  <div class="contacto-form-mapa">
+  <section class="formulario-contacto" aria-labelledby="titulo-formulario">
+      <h2 id="titulo-formulario">Escríbenos</h2>
+      <p>¿Tienes alguna duda o sugerencia? Completa el formulario y cuéntanos.</p>
+      <div class="alert alert-info alert-glossy" role="alert">Formulario para dudas y sugerencias.</div>
+      <form id="formulario-contacto" action="https://formspree.io/f/mwlbvbwl" method="POST" accept-charset="UTF-8">
+        <div class="campo-formulario">
+          <label for="nombre">Nombre</label>
+          <input class="form-control" type="text" id="nombre" name="nombre" autocomplete="name" required>
+        </div>
+        <div class="campo-formulario">
+          <label for="correo">Correo electrónico</label>
+          <input class="form-control" type="email" id="correo" name="correo" autocomplete="email" required>
+        </div>
+        <div class="campo-formulario">
+          <label for="asunto">Asunto</label>
+          <select class="form-select" id="asunto" name="asunto" required>
+            <option value="" selected disabled>Selecciona un tema</option>
+            <option value="consulta">Consulta</option>
+            <option value="sugerencia">Sugerencia</option>
+            <option value="colaboracion">Colaboración</option>
+          </select>
+        </div>
+        <div class="campo-formulario">
+          <label for="mensaje">Mensaje</label>
+          <textarea class="form-control" id="mensaje" name="mensaje" rows="5" required></textarea>
+        </div>
+        <button class="boton-formulario btn btn-pink" type="submit">Enviar mensaje</button>
+      </form>
+      <div id="aviso-envio" class="alert mt-3" role="status" aria-live="polite" hidden></div>
+      <a
+        class="btn btn-success d-inline-flex align-items-center gap-2 mt-3"
+        href="https://wa.me/525533899647?text=Hola%21%20Puedes%20darme%20informaci%C3%B3n%20personalizada%3F"
+        target="_blank"
+        rel="noopener noreferrer">
+        <i class="bi bi-whatsapp fs-4" aria-hidden="true"></i>
+        <span>Escríbenos por WhatsApp</span>
+      </a>
+  </section>
+
+  <section class="mapa-contacto" aria-labelledby="titulo-mapa">
+    <h2 id="titulo-mapa">Encuéntranos</h2>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3760.382101324367!2d-99.23091402452562!3d19.525202437717066!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x85d21d2c709f0001%3A0xe04196814d86da5c!2sMundo%20E!5e0!3m2!1ses!2smx!4v1796745558132!5m2!1ses!2smx"
+      title="Mapa de Mundo E en Google Maps"
+      allowfullscreen
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin">
+    </iframe>
+  </section>
+  </div>
+</main>
+<footer>
+  <div class="logo">
+    <div style="text-align: center;">
+    <img src="imagenes/glossylogo.png" alt="Logo de Glossy Grl" width="200">
+    </div>
+  </div>
+    <address>Contacto: Glosssy GRL</address>
+</footer>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script>
+  const formularioContacto = document.getElementById("formulario-contacto");
+  const avisoEnvio = document.getElementById("aviso-envio");
+
+  formularioContacto.addEventListener("submit", async (evento) => {
+    evento.preventDefault();
+
+    const botonEnviar = formularioContacto.querySelector('button[type="submit"]');
+    botonEnviar.disabled = true;
+    avisoEnvio.hidden = true;
+
+    try {
+      const respuesta = await fetch(formularioContacto.action, {
+        method: "POST",
+        body: new FormData(formularioContacto),
+        headers: { Accept: "application/json" }
+      });
+
+      if (respuesta.ok) {
+        avisoEnvio.className = "alert alert-success mt-3";
+        avisoEnvio.textContent = "¡Tu mensaje se envió correctamente! Gracias por escribirnos.";
+        formularioContacto.reset();
+      } else {
+        avisoEnvio.className = "alert alert-danger mt-3";
+        avisoEnvio.textContent = respuesta.status === 429
+          ? "Recibimos muchos envíos. Espera un momento e inténtalo de nuevo."
+          : "No se pudo enviar tu mensaje. Revisa tus datos e inténtalo de nuevo.";
+      }
+    } catch (error) {
+      avisoEnvio.className = "alert alert-danger mt-3";
+      avisoEnvio.textContent = "No se pudo conectar. Revisa tu conexión e inténtalo de nuevo.";
+    }
+
+    avisoEnvio.hidden = false;
+    botonEnviar.disabled = false;
+  });
+</script>
+</body>
+</html>
