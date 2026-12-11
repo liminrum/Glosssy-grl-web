@@ -1,4 +1,4 @@
-/* Base, navegación y componentes compartidos */
+
 * {
   box-sizing: border-box;
 }
@@ -1255,5 +1255,30 @@ main > section article {
   .pagina-catalogo-marcas .catalogo-marcas__tabla td {
     padding: .55rem;
     font-size: .9rem;
+  }
+}
+
+/* contactos.html: acomodo para pantallas pequeñas */
+@media (max-width: 600px) {
+  .pagina-interna main.lista-contactos {
+    grid-template-columns: 1fr;
+    gap: .75rem;
+  }
+  .pagina-interna main.lista-contactos > .contacto-marca {
+    gap: .8rem;
+    padding: .85rem;
+  }
+  .pagina-interna main.lista-contactos .logo-marca {
+    width: 88px;
+    min-width: 88px;
+    height: 88px;
+    flex: 0 0 88px;
+  }
+  .pagina-interna main.lista-contactos .contacto-marca > div:last-child {
+    min-width: 0;
+    overflow-wrap: anywhere;
+  }
+  .pagina-interna main.lista-contactos .contacto-marca p {
+    overflow-wrap: anywhere;
   }
 }
